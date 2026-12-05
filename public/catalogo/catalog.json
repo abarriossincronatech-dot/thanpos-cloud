@@ -1,0 +1,2326 @@
+[
+  {
+    "file": "7up_refresco_lima_limon_2_l.webp",
+    "name": "7up Refresco Lima Limon 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/7up_refresco_lima_limon_2_l.webp"
+  },
+  {
+    "file": "ace_detergente_en_polvo_1_kg.webp",
+    "name": "Ace Detergente en Polvo 1 KG",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/ace_detergente_en_polvo_1_kg.webp"
+  },
+  {
+    "file": "ace_detergente_en_polvo_400_g.webp",
+    "name": "Ace Detergente en Polvo 400 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/ace_detergente_en_polvo_400_g.webp"
+  },
+  {
+    "file": "ace_detergente_en_polvo_500_g.webp",
+    "name": "Ace Detergente en Polvo 500 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/ace_detergente_en_polvo_500_g.webp"
+  },
+  {
+    "file": "alpina_leche_condensada_397_g.webp",
+    "name": "Alpina Leche Condensada 397 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/alpina_leche_condensada_397_g.webp"
+  },
+  {
+    "file": "always_toallas_sanitarias_10_unidades.webp",
+    "name": "Always Toallas Sanitarias 10 unidades",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/always_toallas_sanitarias_10_unidades.webp"
+  },
+  {
+    "file": "ariel_detergente_en_polvo_1_kg.webp",
+    "name": "Ariel Detergente en Polvo 1 KG",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/ariel_detergente_en_polvo_1_kg.webp"
+  },
+  {
+    "file": "ariel_detergente_en_polvo_2_kg.webp",
+    "name": "Ariel Detergente en Polvo 2 KG",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/ariel_detergente_en_polvo_2_kg.webp"
+  },
+  {
+    "file": "ariel_detergente_en_polvo_400_g.webp",
+    "name": "Ariel Detergente en Polvo 400 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/ariel_detergente_en_polvo_400_g.webp"
+  },
+  {
+    "file": "avelina_harina_de_trigo_todo_uso_1_kg.webp",
+    "name": "Avelina Harina De Trigo Todo Uso 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/avelina_harina_de_trigo_todo_uso_1_kg.webp"
+  },
+  {
+    "file": "axion_lavaplatos_en_crema_aloe_425_g.webp",
+    "name": "Axion Lavaplatos en Crema Aloe 425 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/axion_lavaplatos_en_crema_aloe_425_g.webp"
+  },
+  {
+    "file": "axion_lavaplatos_en_crema_limon_425_g.webp",
+    "name": "Axion Lavaplatos en Crema Limon 425 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/axion_lavaplatos_en_crema_limon_425_g.webp"
+  },
+  {
+    "file": "axion_lavaplatos_en_crema_limon_750_g.webp",
+    "name": "Axion Lavaplatos en Crema Limon 750 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/axion_lavaplatos_en_crema_limon_750_g.webp"
+  },
+  {
+    "file": "babysec_toallitas_humedas_50_unidades.webp",
+    "name": "Babysec Toallitas Húmedas 50 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/babysec_toallitas_humedas_50_unidades.webp"
+  },
+  {
+    "file": "bertolli_aceite_de_oliva_extra_virgen_500_ml.webp",
+    "name": "Bertolli Aceite De Oliva Extra Virgen 500 ML",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/bertolli_aceite_de_oliva_extra_virgen_500_ml.webp"
+  },
+  {
+    "file": "bimbo_pan_de_sandwich_blanco_600_g.webp",
+    "name": "Bimbo Pan De Sándwich Blanco 600 G",
+    "category": "Panadería",
+    "tax_type": "G",
+    "image_url": "/catalogo/bimbo_pan_de_sandwich_blanco_600_g.webp"
+  },
+  {
+    "file": "bimbo_pan_de_sandwich_integral_600_g.webp",
+    "name": "Bimbo Pan De Sándwich Integral 600 G",
+    "category": "Panadería",
+    "tax_type": "G",
+    "image_url": "/catalogo/bimbo_pan_de_sandwich_integral_600_g.webp"
+  },
+  {
+    "file": "bon_bon_bum_chupeta_fresa_17_g.webp",
+    "name": "Bon Bon Bum Chupeta Fresa 17 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/bon_bon_bum_chupeta_fresa_17_g.webp"
+  },
+  {
+    "file": "bon_bon_bum_chupeta_surtida_24_unidades.webp",
+    "name": "Bon Bon Bum Chupeta Surtida 24 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/bon_bon_bum_chupeta_surtida_24_unidades.webp"
+  },
+  {
+    "file": "cafe_el_penon_cafe_en_grano_500_g.webp",
+    "name": "Cafe El Penon Café en en Grano 500 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/cafe_el_penon_cafe_en_grano_500_g.webp"
+  },
+  {
+    "file": "cafe_madrid_cafe_molido_500_g.webp",
+    "name": "Cafe Madrid Café Molido 500 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/cafe_madrid_cafe_molido_500_g.webp"
+  },
+  {
+    "file": "cafe_puro_cafe_molido_250_g.webp",
+    "name": "Cafe Puro Café Molido 250 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/cafe_puro_cafe_molido_250_g.webp"
+  },
+  {
+    "file": "cafe_san_domingo_cafe_molido_500_g.webp",
+    "name": "Cafe San Domingo Café Molido 500 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/cafe_san_domingo_cafe_molido_500_g.webp"
+  },
+  {
+    "file": "california_sardinas_en_aceite_125_g.webp",
+    "name": "California Sardinas en Aceite 125 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/california_sardinas_en_aceite_125_g.webp"
+  },
+  {
+    "file": "capri_pasta_corta_tornillo_500_g.webp",
+    "name": "Capri Pasta Corta Tornillo 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/capri_pasta_corta_tornillo_500_g.webp"
+  },
+  {
+    "file": "cheese_tris_snack_de_maiz_con_queso_100_g.webp",
+    "name": "Cheese Tris Snack De Maíz Con Queso 100 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/cheese_tris_snack_de_maiz_con_queso_100_g.webp"
+  },
+  {
+    "file": "cheetos_snack_de_maiz_con_queso_150_g.webp",
+    "name": "Cheetos Snack De Maíz Con Queso 150 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/cheetos_snack_de_maiz_con_queso_150_g.webp"
+  },
+  {
+    "file": "cheetos_snack_de_maiz_con_queso_30_g.webp",
+    "name": "Cheetos Snack De Maíz Con Queso 30 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/cheetos_snack_de_maiz_con_queso_30_g.webp"
+  },
+  {
+    "file": "chef_diablitos_underwood_115_g.webp",
+    "name": "Chef Diablitos Underwood 115 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/chef_diablitos_underwood_115_g.webp"
+  },
+  {
+    "file": "chinotto_refresco_2_l.webp",
+    "name": "Chinotto Refresco 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/chinotto_refresco_2_l.webp"
+  },
+  {
+    "file": "chinotto_refresco_lata_355_ml.webp",
+    "name": "Chinotto Refresco Lata 355 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/chinotto_refresco_lata_355_ml.webp"
+  },
+  {
+    "file": "chupeta_de_corazon_chupeta_12_unidades.webp",
+    "name": "Chupeta De Corazon Chupeta 12 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/chupeta_de_corazon_chupeta_12_unidades.webp"
+  },
+  {
+    "file": "cif_limpiador_cremoso_500_ml.webp",
+    "name": "Cif Limpiador Cremoso 500 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/cif_limpiador_cremoso_500_ml.webp"
+  },
+  {
+    "file": "cigala_arroz_blanco_1_kg.webp",
+    "name": "Cigala Arroz Blanco 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/cigala_arroz_blanco_1_kg.webp"
+  },
+  {
+    "file": "clorox_blanqueador_cloro_1_l.webp",
+    "name": "Clorox Blanqueador Cloro 1 L",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/clorox_blanqueador_cloro_1_l.webp"
+  },
+  {
+    "file": "clorox_blanqueador_cloro_500_ml.webp",
+    "name": "Clorox Blanqueador Cloro 500 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/clorox_blanqueador_cloro_500_ml.webp"
+  },
+  {
+    "file": "clover_margarina_500_g.webp",
+    "name": "Clover Margarina 500 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/clover_margarina_500_g.webp"
+  },
+  {
+    "file": "club_social_galleta_salada_integral_234_g.webp",
+    "name": "Club Social Galleta Salada Integral 234 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/club_social_galleta_salada_integral_234_g.webp"
+  },
+  {
+    "file": "club_social_galleta_salada_original_234_g.webp",
+    "name": "Club Social Galleta Salada Original 234 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/club_social_galleta_salada_original_234_g.webp"
+  },
+  {
+    "file": "coca_cola_refresco_cola_1_5_l.webp",
+    "name": "Coca Cola Refresco Cola 1 5 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/coca_cola_refresco_cola_1_5_l.webp"
+  },
+  {
+    "file": "coca_cola_refresco_cola_2_l.webp",
+    "name": "Coca Cola Refresco Cola 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/coca_cola_refresco_cola_2_l.webp"
+  },
+  {
+    "file": "coca_cola_refresco_cola_355_ml_lata.webp",
+    "name": "Coca Cola Refresco Cola 355 ML Lata",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/coca_cola_refresco_cola_355_ml_lata.webp"
+  },
+  {
+    "file": "cocosette_galleta_maxi_coco_150_g.webp",
+    "name": "Cocosette Galleta Maxi Coco 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/cocosette_galleta_maxi_coco_150_g.webp"
+  },
+  {
+    "file": "cocosette_galleta_rellena_de_coco_50_g.webp",
+    "name": "Cocosette Galleta Rellena De Coco 50 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/cocosette_galleta_rellena_de_coco_50_g.webp"
+  },
+  {
+    "file": "colgate_cepillo_dental_1_unidad.webp",
+    "name": "Colgate Cepillo Dental 1 unidad",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/colgate_cepillo_dental_1_unidad.webp"
+  },
+  {
+    "file": "colgate_enjuague_bucal_plax_250_ml.webp",
+    "name": "Colgate Enjuague Bucal Plax 250 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/colgate_enjuague_bucal_plax_250_ml.webp"
+  },
+  {
+    "file": "colgate_pasta_dental_triple_accion_150_ml.webp",
+    "name": "Colgate Pasta Dental Triple Accion 150 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/colgate_pasta_dental_triple_accion_150_ml.webp"
+  },
+  {
+    "file": "colgate_pasta_dental_triple_accion_50_ml.webp",
+    "name": "Colgate Pasta Dental Triple Accion 50 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/colgate_pasta_dental_triple_accion_50_ml.webp"
+  },
+  {
+    "file": "colgate_pasta_dental_triple_accion_75_ml.webp",
+    "name": "Colgate Pasta Dental Triple Accion 75 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/colgate_pasta_dental_triple_accion_75_ml.webp"
+  },
+  {
+    "file": "crisco_aceite_vegetal_1_l.webp",
+    "name": "Crisco Aceite Vegetal 1 L",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/crisco_aceite_vegetal_1_l.webp"
+  },
+  {
+    "file": "del_monte_ketchup_397_g.webp",
+    "name": "Del Monte Ketchup 397 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/del_monte_ketchup_397_g.webp"
+  },
+  {
+    "file": "del_monte_maiz_dulce_432_g.webp",
+    "name": "Del Monte Maíz Dulce 432 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/del_monte_maiz_dulce_432_g.webp"
+  },
+  {
+    "file": "del_monte_salsa_de_tomate_397_g.webp",
+    "name": "Del Monte Salsa De Tomate 397 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/del_monte_salsa_de_tomate_397_g.webp"
+  },
+  {
+    "file": "diamond_papel_aluminio_25_pies.webp",
+    "name": "Diamond Papel Aluminio 25 Pies",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/diamond_papel_aluminio_25_pies.webp"
+  },
+  {
+    "file": "diana_atun_en_agua_140_g.webp",
+    "name": "Diana Atún en Agua 140 G",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/diana_atun_en_agua_140_g.webp"
+  },
+  {
+    "file": "domestos_desinfectante_500_ml.webp",
+    "name": "Domestos Desinfectante 500 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/domestos_desinfectante_500_ml.webp"
+  },
+  {
+    "file": "dona_emilia_mantequilla_de_mani_500_g.webp",
+    "name": "Dona Emilia Mantequilla De Maní 500 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/dona_emilia_mantequilla_de_mani_500_g.webp"
+  },
+  {
+    "file": "doritos_tortillas_de_maiz_nacho_150_g.webp",
+    "name": "Doritos Tortillas De Maíz Nacho 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/doritos_tortillas_de_maiz_nacho_150_g.webp"
+  },
+  {
+    "file": "dove_jabon_de_tocador_90_g.webp",
+    "name": "Dove Jabón De Tocador 90 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/dove_jabon_de_tocador_90_g.webp"
+  },
+  {
+    "file": "downy_suavizante_de_ropa_1_l.webp",
+    "name": "Downy Suavizante De Ropa 1 L",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/downy_suavizante_de_ropa_1_l.webp"
+  },
+  {
+    "file": "el_nacional_chocolate_para_taza_200_g.webp",
+    "name": "El Nacional Chocolate para Taza 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/el_nacional_chocolate_para_taza_200_g.webp"
+  },
+  {
+    "file": "el_penon_cafe_molido_500_g.webp",
+    "name": "El Penon Café Molido 500 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/el_penon_cafe_molido_500_g.webp"
+  },
+  {
+    "file": "el_rey_azucar_refinada_1_kg.webp",
+    "name": "El Rey Azúcar Refinada 1 KG",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/el_rey_azucar_refinada_1_kg.webp"
+  },
+  {
+    "file": "ensueno_suavizante_de_ropa_900_ml.webp",
+    "name": "Ensueno Suavizante De Ropa 900 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/ensueno_suavizante_de_ropa_900_ml.webp"
+  },
+  {
+    "file": "eveba_atun_en_agua_170_g.webp",
+    "name": "Eveba Atún en Agua 170 G",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/eveba_atun_en_agua_170_g.webp"
+  },
+  {
+    "file": "fabuloso_limpiador_multiusos_lavanda_1_l.webp",
+    "name": "Fabuloso Limpiador Multiusos Lavanda 1 L",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/fabuloso_limpiador_multiusos_lavanda_1_l.webp"
+  },
+  {
+    "file": "fama_de_america_cafe_molido_250_g.webp",
+    "name": "Fama De America Café Molido 250 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/fama_de_america_cafe_molido_250_g.webp"
+  },
+  {
+    "file": "fama_de_america_cafe_molido_500_g.webp",
+    "name": "Fama De America Café Molido 500 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/fama_de_america_cafe_molido_500_g.webp"
+  },
+  {
+    "file": "fresca_refresco_de_toronja_lata_355_ml.webp",
+    "name": "Fresca Refresco De Toronja Lata 355 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/fresca_refresco_de_toronja_lata_355_ml.webp"
+  },
+  {
+    "file": "frescolita_refresco_2_l.webp",
+    "name": "Frescolita Refresco 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/frescolita_refresco_2_l.webp"
+  },
+  {
+    "file": "galleta_maria_luisa_galleta_rellena_150_g.webp",
+    "name": "Galleta Maria Luisa Galleta Rellena 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/galleta_maria_luisa_galleta_rellena_150_g.webp"
+  },
+  {
+    "file": "galleta_puig_galleta_soda_200_g.webp",
+    "name": "Galleta Puig Galleta Soda 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/galleta_puig_galleta_soda_200_g.webp"
+  },
+  {
+    "file": "gama_atun_en_aceite_170_g.webp",
+    "name": "Gama Atún en Aceite 170 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/gama_atun_en_aceite_170_g.webp"
+  },
+  {
+    "file": "gatorade_bebida_deportiva_frutas_tropicales_500_ml.webp",
+    "name": "Gatorade Bebida Deportiva Frutas Tropicales 500 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/gatorade_bebida_deportiva_frutas_tropicales_500_ml.webp"
+  },
+  {
+    "file": "gatorade_bebida_deportiva_naranja_500_ml.webp",
+    "name": "Gatorade Bebida Deportiva Naranja 500 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/gatorade_bebida_deportiva_naranja_500_ml.webp"
+  },
+  {
+    "file": "gelatina_royal_gelatina_fresa_80_g.webp",
+    "name": "Gelatina Royal Gelatina Fresa 80 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/gelatina_royal_gelatina_fresa_80_g.webp"
+  },
+  {
+    "file": "gelatina_royal_gelatina_naranja_80_g.webp",
+    "name": "Gelatina Royal Gelatina Naranja 80 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/gelatina_royal_gelatina_naranja_80_g.webp"
+  },
+  {
+    "file": "gelatina_royal_gelatina_uva_80_g.webp",
+    "name": "Gelatina Royal Gelatina Uva 80 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/gelatina_royal_gelatina_uva_80_g.webp"
+  },
+  {
+    "file": "gillette_maquina_de_afeitar_desechable_2_unidades.webp",
+    "name": "Gillette Máquina De Afeitar Desechable 2 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/gillette_maquina_de_afeitar_desechable_2_unidades.webp"
+  },
+  {
+    "file": "gillette_prestobarba_maquina_de_afeitar_3_unidades.webp",
+    "name": "Gillette Prestobarba Máquina De Afeitar 3 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/gillette_prestobarba_maquina_de_afeitar_3_unidades.webp"
+  },
+  {
+    "file": "golden_refresco_kolita_2_l.webp",
+    "name": "Golden Refresco Kolita 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/golden_refresco_kolita_2_l.webp"
+  },
+  {
+    "file": "golden_refresco_manzana_2_l.webp",
+    "name": "Golden Refresco Manzana 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/golden_refresco_manzana_2_l.webp"
+  },
+  {
+    "file": "golden_refresco_naranja_2_l.webp",
+    "name": "Golden Refresco Naranja 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/golden_refresco_naranja_2_l.webp"
+  },
+  {
+    "file": "golden_refresco_uva_2_l.webp",
+    "name": "Golden Refresco Uva 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/golden_refresco_uva_2_l.webp"
+  },
+  {
+    "file": "goya_frijoles_negros_425_g.webp",
+    "name": "Goya Frijoles Negros 425 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/goya_frijoles_negros_425_g.webp"
+  },
+  {
+    "file": "goya_lentejas_425_g.webp",
+    "name": "Goya Lentejas 425 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/goya_lentejas_425_g.webp"
+  },
+  {
+    "file": "granoro_pasta_espagueti_500_g.webp",
+    "name": "Granoro Pasta Espagueti 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/granoro_pasta_espagueti_500_g.webp"
+  },
+  {
+    "file": "granoro_pasta_penne_rigate_500_g.webp",
+    "name": "Granoro Pasta Penne Rigate 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/granoro_pasta_penne_rigate_500_g.webp"
+  },
+  {
+    "file": "harina_juana_harina_de_maiz_amarilla_1_kg.webp",
+    "name": "Harina Juana Harina De Maíz Amarilla 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/harina_juana_harina_de_maiz_amarilla_1_kg.webp"
+  },
+  {
+    "file": "harina_juana_harina_de_trigo_todo_uso_1_kg.webp",
+    "name": "Harina Juana Harina De Trigo Todo Uso 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/harina_juana_harina_de_trigo_todo_uso_1_kg.webp"
+  },
+  {
+    "file": "harina_pan_harina_de_maiz_blanco_500_g.webp",
+    "name": "Harina Pan Harina De Maíz Blanco 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/harina_pan_harina_de_maiz_blanco_500_g.webp"
+  },
+  {
+    "file": "harina_pan_mezcla_para_cachapas_500_g.webp",
+    "name": "Harina Pan Mezcla para Cachapas 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/harina_pan_mezcla_para_cachapas_500_g.webp"
+  },
+  {
+    "file": "head_shoulders_shampoo_anticaspa_400_ml.webp",
+    "name": "Head Shoulders Shampoo Anticaspa 400 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/head_shoulders_shampoo_anticaspa_400_ml.webp"
+  },
+  {
+    "file": "heinz_arvejas_verdes_400_g.webp",
+    "name": "Heinz Arvejas Verdes 400 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/heinz_arvejas_verdes_400_g.webp"
+  },
+  {
+    "file": "heinz_caraotas_negras_400_g.webp",
+    "name": "Heinz Caraotas Negras 400 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/heinz_caraotas_negras_400_g.webp"
+  },
+  {
+    "file": "heinz_mayonesa_400_g.webp",
+    "name": "Heinz Mayonesa 400 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/heinz_mayonesa_400_g.webp"
+  },
+  {
+    "file": "heinz_salsa_bbq_397_g.webp",
+    "name": "Heinz Salsa BBQ 397 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/heinz_salsa_bbq_397_g.webp"
+  },
+  {
+    "file": "heinz_salsa_de_tomate_ketchup_198_g.webp",
+    "name": "Heinz Salsa De Tomate Ketchup 198 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/heinz_salsa_de_tomate_ketchup_198_g.webp"
+  },
+  {
+    "file": "heinz_salsa_de_tomate_ketchup_397_g.webp",
+    "name": "Heinz Salsa De Tomate Ketchup 397 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/heinz_salsa_de_tomate_ketchup_397_g.webp"
+  },
+  {
+    "file": "heinz_salsa_de_tomate_ketchup_567_g.webp",
+    "name": "Heinz Salsa De Tomate Ketchup 567 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/heinz_salsa_de_tomate_ketchup_567_g.webp"
+  },
+  {
+    "file": "hellmann_s_mayonesa_400_g.webp",
+    "name": "Hellmann S Mayonesa 400 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/hellmann_s_mayonesa_400_g.webp"
+  },
+  {
+    "file": "hit_jugo_de_mango_1_l.webp",
+    "name": "Hit Jugo De Mango 1 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/hit_jugo_de_mango_1_l.webp"
+  },
+  {
+    "file": "hit_jugo_de_naranja_1_l.webp",
+    "name": "Hit Jugo De Naranja 1 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/hit_jugo_de_naranja_1_l.webp"
+  },
+  {
+    "file": "huggies_panales_talla_m_10_unidades.webp",
+    "name": "Huggies Pañales Talla M 10 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/huggies_panales_talla_m_10_unidades.webp"
+  },
+  {
+    "file": "iberia_ajo_en_polvo_55_g.webp",
+    "name": "Iberia Ajo en Polvo 55 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/iberia_ajo_en_polvo_55_g.webp"
+  },
+  {
+    "file": "iberia_vinagre_blanco_500_ml.webp",
+    "name": "Iberia Vinagre Blanco 500 ML",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/iberia_vinagre_blanco_500_ml.webp"
+  },
+  {
+    "file": "iberia_vinagre_de_manzana_500_ml.webp",
+    "name": "Iberia Vinagre De Manzana 500 ML",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/iberia_vinagre_de_manzana_500_ml.webp"
+  },
+  {
+    "file": "induveca_salami_500_g.webp",
+    "name": "Induveca Salamí 500 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/induveca_salami_500_g.webp"
+  },
+  {
+    "file": "jabon_azul_las_llave_jabon_azul_en_pan_250_g.webp",
+    "name": "Jabon Azul Las Llave Jabón Azul en Pan 250 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/jabon_azul_las_llave_jabon_azul_en_pan_250_g.webp"
+  },
+  {
+    "file": "jabon_azul_las_llave_jabon_azul_en_pan_500_g.webp",
+    "name": "Jabon Azul Las Llave Jabón Azul en Pan 500 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/jabon_azul_las_llave_jabon_azul_en_pan_500_g.webp"
+  },
+  {
+    "file": "jabon_las_llave_azul_jabon_en_pan_multiusos_400_g.webp",
+    "name": "Jabon Las Llave Azul Jabón en Pan Multiusos 400 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/jabon_las_llave_azul_jabon_en_pan_multiusos_400_g.webp"
+  },
+  {
+    "file": "kaly_arroz_blanco_1_kg.webp",
+    "name": "Kaly Arroz Blanco 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/kaly_arroz_blanco_1_kg.webp"
+  },
+  {
+    "file": "kaly_arroz_blanco_500_g.webp",
+    "name": "Kaly Arroz Blanco 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/kaly_arroz_blanco_500_g.webp"
+  },
+  {
+    "file": "kellogg_s_choco_krispis_380_g.webp",
+    "name": "Kellogg S Choco Krispis 380 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/kellogg_s_choco_krispis_380_g.webp"
+  },
+  {
+    "file": "kellogg_s_corn_flakes_500_g.webp",
+    "name": "Kellogg S Corn Flakes 500 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/kellogg_s_corn_flakes_500_g.webp"
+  },
+  {
+    "file": "kellogg_s_zucaritas_400_g.webp",
+    "name": "Kellogg S Zucaritas 400 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/kellogg_s_zucaritas_400_g.webp"
+  },
+  {
+    "file": "knorr_caldo_de_gallina_en_polvo_200_g.webp",
+    "name": "Knorr Caldo De Gallina en Polvo 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/knorr_caldo_de_gallina_en_polvo_200_g.webp"
+  },
+  {
+    "file": "knorr_cubito_de_caldo_de_pollo_8_unidades.webp",
+    "name": "Knorr Cubito De Caldo De Pollo 8 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/knorr_cubito_de_caldo_de_pollo_8_unidades.webp"
+  },
+  {
+    "file": "knorr_sopa_crema_de_pollo_70_g.webp",
+    "name": "Knorr Sopa Crema De Pollo 70 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/knorr_sopa_crema_de_pollo_70_g.webp"
+  },
+  {
+    "file": "konfyt_azucar_refinada_1_kg.webp",
+    "name": "Konfyt Azúcar Refinada 1 KG",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/konfyt_azucar_refinada_1_kg.webp"
+  },
+  {
+    "file": "kotex_toallas_sanitarias_10_unidades.webp",
+    "name": "Kotex Toallas Sanitarias 10 unidades",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/kotex_toallas_sanitarias_10_unidades.webp"
+  },
+  {
+    "file": "kraft_mayonesa_175_g.webp",
+    "name": "Kraft Mayonesa 175 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/kraft_mayonesa_175_g.webp"
+  },
+  {
+    "file": "kraft_mayonesa_445_g.webp",
+    "name": "Kraft Mayonesa 445 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/kraft_mayonesa_445_g.webp"
+  },
+  {
+    "file": "kraft_mayonesa_850_g.webp",
+    "name": "Kraft Mayonesa 850 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/kraft_mayonesa_850_g.webp"
+  },
+  {
+    "file": "kraft_queso_crema_226_g.webp",
+    "name": "Kraft Queso Crema 226 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/kraft_queso_crema_226_g.webp"
+  },
+  {
+    "file": "la_campina_arequipe_500_g.webp",
+    "name": "La Campina Arequipe 500 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_campina_arequipe_500_g.webp"
+  },
+  {
+    "file": "la_campina_leche_en_polvo_completa_1_kg.webp",
+    "name": "La Campina Leche en Polvo Completa 1 KG",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_campina_leche_en_polvo_completa_1_kg.webp"
+  },
+  {
+    "file": "la_campina_leche_en_polvo_completa_400_g.webp",
+    "name": "La Campina Leche en Polvo Completa 400 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_campina_leche_en_polvo_completa_400_g.webp"
+  },
+  {
+    "file": "la_campina_leche_en_polvo_completa_900_g.webp",
+    "name": "La Campina Leche en Polvo Completa 900 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_campina_leche_en_polvo_completa_900_g.webp"
+  },
+  {
+    "file": "la_campina_yogurt_de_durazno_250_g.webp",
+    "name": "La Campina Yogurt De Durazno 250 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_campina_yogurt_de_durazno_250_g.webp"
+  },
+  {
+    "file": "la_campina_yogurt_de_fresa_250_g.webp",
+    "name": "La Campina Yogurt De Fresa 250 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_campina_yogurt_de_fresa_250_g.webp"
+  },
+  {
+    "file": "la_comadre_aji_dulce_molido_200_g.webp",
+    "name": "La Comadre Aji Dulce Molido 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_comadre_aji_dulce_molido_200_g.webp"
+  },
+  {
+    "file": "la_costena_jalapenos_en_rajas_220_g.webp",
+    "name": "La Costena Jalapenos en Rajas 220 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_costena_jalapenos_en_rajas_220_g.webp"
+  },
+  {
+    "file": "la_espanola_aceite_de_oliva_500_ml.webp",
+    "name": "La Espanola Aceite De Oliva 500 ML",
+    "category": "Panadería",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_espanola_aceite_de_oliva_500_ml.webp"
+  },
+  {
+    "file": "la_especial_panela_de_papelon_500_g.webp",
+    "name": "La Especial Panela De Papelón 500 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_especial_panela_de_papelon_500_g.webp"
+  },
+  {
+    "file": "la_giralda_guisantes_verdes_425_g.webp",
+    "name": "La Giralda Guisantes Verdes 425 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_giralda_guisantes_verdes_425_g.webp"
+  },
+  {
+    "file": "la_giralda_maiz_dulce_en_granos_425_g.webp",
+    "name": "La Giralda Maíz Dulce en Granos 425 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_giralda_maiz_dulce_en_granos_425_g.webp"
+  },
+  {
+    "file": "la_llave_lavaplatos_liquido_500_ml.webp",
+    "name": "La Llave Lavaplatos Líquido 500 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_llave_lavaplatos_liquido_500_ml.webp"
+  },
+  {
+    "file": "la_pastora_arvejas_500_g.webp",
+    "name": "La Pastora Arvejas 500 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_pastora_arvejas_500_g.webp"
+  },
+  {
+    "file": "la_pastora_lentejas_500_g.webp",
+    "name": "La Pastora Lentejas 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_pastora_lentejas_500_g.webp"
+  },
+  {
+    "file": "la_perfecta_salsa_de_ajo_300_ml.webp",
+    "name": "La Perfecta Salsa De Ajo 300 ML",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_perfecta_salsa_de_ajo_300_ml.webp"
+  },
+  {
+    "file": "la_vienesa_pan_de_hot_dog_8_unidades.webp",
+    "name": "La Vienesa Pan De Hot Dog 8 unidades",
+    "category": "Charcutería",
+    "tax_type": "G",
+    "image_url": "/catalogo/la_vienesa_pan_de_hot_dog_8_unidades.webp"
+  },
+  {
+    "file": "lady_speed_stick_desodorante_barra_45_g.webp",
+    "name": "Lady Speed Stick Desodorante Barra 45 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/lady_speed_stick_desodorante_barra_45_g.webp"
+  },
+  {
+    "file": "las_llave_detergente_en_polvo_1_kg.webp",
+    "name": "Las Llave Detergente en Polvo 1 KG",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/las_llave_detergente_en_polvo_1_kg.webp"
+  },
+  {
+    "file": "las_llave_detergente_en_polvo_400_g.webp",
+    "name": "Las Llave Detergente en Polvo 400 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/las_llave_detergente_en_polvo_400_g.webp"
+  },
+  {
+    "file": "las_llave_detergente_en_polvo_500_g.webp",
+    "name": "Las Llave Detergente en Polvo 500 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/las_llave_detergente_en_polvo_500_g.webp"
+  },
+  {
+    "file": "las_llave_jabon_en_barra_azul_200_g.webp",
+    "name": "Las Llave Jabón en Barra Azul 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/las_llave_jabon_en_barra_azul_200_g.webp"
+  },
+  {
+    "file": "laso_jabon_en_polvo_1_kg.webp",
+    "name": "Laso Jabón en Polvo 1 KG",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/laso_jabon_en_polvo_1_kg.webp"
+  },
+  {
+    "file": "leudante_royal_polvo_para_hornear_200_g.webp",
+    "name": "Leudante Royal Polvo para Hornear 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/leudante_royal_polvo_para_hornear_200_g.webp"
+  },
+  {
+    "file": "lipton_te_negro_20_bolsitas.webp",
+    "name": "Lipton Té Negro 20 Bolsitas",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/lipton_te_negro_20_bolsitas.webp"
+  },
+  {
+    "file": "listerine_enjuague_bucal_cool_mint_250_ml.webp",
+    "name": "Listerine Enjuague Bucal Cool Mint 250 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/listerine_enjuague_bucal_cool_mint_250_ml.webp"
+  },
+  {
+    "file": "maggi_cubito_de_caldo_de_costilla_8_unidades.webp",
+    "name": "Maggi Cubito De Caldo De Costilla 8 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/maggi_cubito_de_caldo_de_costilla_8_unidades.webp"
+  },
+  {
+    "file": "maggi_cubito_de_caldo_de_pollo_8_unidades.webp",
+    "name": "Maggi Cubito De Caldo De Pollo 8 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/maggi_cubito_de_caldo_de_pollo_8_unidades.webp"
+  },
+  {
+    "file": "maggi_salsa_inglesa_145_ml.webp",
+    "name": "Maggi Salsa Inglesa 145 ML",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/maggi_salsa_inglesa_145_ml.webp"
+  },
+  {
+    "file": "maggi_sazonatodo_200_g.webp",
+    "name": "Maggi Sazonatodo 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/maggi_sazonatodo_200_g.webp"
+  },
+  {
+    "file": "maggi_sopa_de_pollo_con_fideos_65_g.webp",
+    "name": "Maggi Sopa De Pollo Con Fideos 65 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/maggi_sopa_de_pollo_con_fideos_65_g.webp"
+  },
+  {
+    "file": "maizina_americana_fecula_de_maiz_400_g.webp",
+    "name": "Maizina Americana Fecula De Maíz 400 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/maizina_americana_fecula_de_maiz_400_g.webp"
+  },
+  {
+    "file": "maltin_polar_malta_botella_250_ml.webp",
+    "name": "Maltin Polar Malta Botella 250 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/maltin_polar_malta_botella_250_ml.webp"
+  },
+  {
+    "file": "maltin_polar_malta_lata_355_ml.webp",
+    "name": "Maltin Polar Malta Lata 355 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/maltin_polar_malta_lata_355_ml.webp"
+  },
+  {
+    "file": "mani_la_especial_mani_con_sal_400_g.webp",
+    "name": "Mani La Especial Maní Con Sal 400 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mani_la_especial_mani_con_sal_400_g.webp"
+  },
+  {
+    "file": "mani_la_especial_mani_salado_150_g.webp",
+    "name": "Mani La Especial Maní Salado 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mani_la_especial_mani_salado_150_g.webp"
+  },
+  {
+    "file": "margarita_atun_en_aceite_170_g.webp",
+    "name": "Margarita Atún en Aceite 170 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/margarita_atun_en_aceite_170_g.webp"
+  },
+  {
+    "file": "margarita_atun_en_agua_170_g.webp",
+    "name": "Margarita Atún en Agua 170 G",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/margarita_atun_en_agua_170_g.webp"
+  },
+  {
+    "file": "margarita_sardinas_en_salsa_de_tomate_170_g.webp",
+    "name": "Margarita Sardinas en Salsa De Tomate 170 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/margarita_sardinas_en_salsa_de_tomate_170_g.webp"
+  },
+  {
+    "file": "maria_dorada_galleta_maria_200_g.webp",
+    "name": "Maria Dorada Galleta Maria 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/maria_dorada_galleta_maria_200_g.webp"
+  },
+  {
+    "file": "maria_puig_galleta_maria_200_g.webp",
+    "name": "Maria Puig Galleta Maria 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/maria_puig_galleta_maria_200_g.webp"
+  },
+  {
+    "file": "marigold_leche_en_polvo_900_g.webp",
+    "name": "Marigold Leche en Polvo 900 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/marigold_leche_en_polvo_900_g.webp"
+  },
+  {
+    "file": "marilu_galleta_de_vainilla_130_g.webp",
+    "name": "Marilu Galleta De Vainilla 130 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/marilu_galleta_de_vainilla_130_g.webp"
+  },
+  {
+    "file": "mary_arroz_blanco_1_kg.webp",
+    "name": "Mary Arroz Blanco 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mary_arroz_blanco_1_kg.webp"
+  },
+  {
+    "file": "mary_arroz_premium_1_kg.webp",
+    "name": "Mary Arroz Premium 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mary_arroz_premium_1_kg.webp"
+  },
+  {
+    "file": "mary_caraotas_negras_500_g.webp",
+    "name": "Mary Caraotas Negras 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mary_caraotas_negras_500_g.webp"
+  },
+  {
+    "file": "mary_frijoles_rojos_500_g.webp",
+    "name": "Mary Frijoles Rojos 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mary_frijoles_rojos_500_g.webp"
+  },
+  {
+    "file": "mary_garbanzos_500_g.webp",
+    "name": "Mary Garbanzos 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mary_garbanzos_500_g.webp"
+  },
+  {
+    "file": "mary_lentejas_500_g.webp",
+    "name": "Mary Lentejas 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mary_lentejas_500_g.webp"
+  },
+  {
+    "file": "maseca_harina_de_maiz_1_kg.webp",
+    "name": "Maseca Harina De Maíz 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/maseca_harina_de_maiz_1_kg.webp"
+  },
+  {
+    "file": "mavesa_aceite_de_girasol_1_l.webp",
+    "name": "Mavesa Aceite De Girasol 1 L",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_aceite_de_girasol_1_l.webp"
+  },
+  {
+    "file": "mavesa_aceite_de_maiz_1_l.webp",
+    "name": "Mavesa Aceite De Maíz 1 L",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_aceite_de_maiz_1_l.webp"
+  },
+  {
+    "file": "mavesa_aceite_de_maiz_500_ml.webp",
+    "name": "Mavesa Aceite De Maíz 500 ML",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_aceite_de_maiz_500_ml.webp"
+  },
+  {
+    "file": "mavesa_atun_en_agua_140_g.webp",
+    "name": "Mavesa Atún en Agua 140 G",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_atun_en_agua_140_g.webp"
+  },
+  {
+    "file": "mavesa_mantequilla_250_g.webp",
+    "name": "Mavesa Mantequilla 250 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_mantequilla_250_g.webp"
+  },
+  {
+    "file": "mavesa_margarina_1_kg.webp",
+    "name": "Mavesa Margarina 1 KG",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_margarina_1_kg.webp"
+  },
+  {
+    "file": "mavesa_margarina_250_g.webp",
+    "name": "Mavesa Margarina 250 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_margarina_250_g.webp"
+  },
+  {
+    "file": "mavesa_margarina_500_g.webp",
+    "name": "Mavesa Margarina 500 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_margarina_500_g.webp"
+  },
+  {
+    "file": "mavesa_mayonesa_175_g.webp",
+    "name": "Mavesa Mayonesa 175 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_mayonesa_175_g.webp"
+  },
+  {
+    "file": "mavesa_mayonesa_445_g.webp",
+    "name": "Mavesa Mayonesa 445 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_mayonesa_445_g.webp"
+  },
+  {
+    "file": "mavesa_mayonesa_910_g.webp",
+    "name": "Mavesa Mayonesa 910 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_mayonesa_910_g.webp"
+  },
+  {
+    "file": "mavesa_mostaza_245_g.webp",
+    "name": "Mavesa Mostaza 245 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_mostaza_245_g.webp"
+  },
+  {
+    "file": "mavesa_salsa_bbq_390_g.webp",
+    "name": "Mavesa Salsa BBQ 390 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_salsa_bbq_390_g.webp"
+  },
+  {
+    "file": "mavesa_salsa_de_tomate_ketchup_198_g.webp",
+    "name": "Mavesa Salsa De Tomate Ketchup 198 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_salsa_de_tomate_ketchup_198_g.webp"
+  },
+  {
+    "file": "mavesa_salsa_de_tomate_ketchup_1_kg.webp",
+    "name": "Mavesa Salsa De Tomate Ketchup 1 KG",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_salsa_de_tomate_ketchup_1_kg.webp"
+  },
+  {
+    "file": "mavesa_salsa_de_tomate_ketchup_397_g.webp",
+    "name": "Mavesa Salsa De Tomate Ketchup 397 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_salsa_de_tomate_ketchup_397_g.webp"
+  },
+  {
+    "file": "mavesa_salsa_para_pastas_tradicional_500_g.webp",
+    "name": "Mavesa Salsa para Pastas Tradicional 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mavesa_salsa_para_pastas_tradicional_500_g.webp"
+  },
+  {
+    "file": "mazeite_aceite_de_maiz_1_l.webp",
+    "name": "Mazeite Aceite De Maíz 1 L",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mazeite_aceite_de_maiz_1_l.webp"
+  },
+  {
+    "file": "mazeite_aceite_de_maiz_500_ml.webp",
+    "name": "Mazeite Aceite De Maíz 500 ML",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mazeite_aceite_de_maiz_500_ml.webp"
+  },
+  {
+    "file": "mazeite_aceite_de_soya_1_l.webp",
+    "name": "Mazeite Aceite De Soya 1 L",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/mazeite_aceite_de_soya_1_l.webp"
+  },
+  {
+    "file": "mi_vaca_leche_en_polvo_900_g.webp",
+    "name": "Mi Vaca Leche en Polvo 900 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/mi_vaca_leche_en_polvo_900_g.webp"
+  },
+  {
+    "file": "milo_bebida_achocolatada_en_polvo_400_g.webp",
+    "name": "Milo Bebida Achocolatada en Polvo 400 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/milo_bebida_achocolatada_en_polvo_400_g.webp"
+  },
+  {
+    "file": "minalba_agua_mineral_1_5_l.webp",
+    "name": "Minalba Agua Mineral 1 5 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/minalba_agua_mineral_1_5_l.webp"
+  },
+  {
+    "file": "minalba_agua_mineral_330_ml.webp",
+    "name": "Minalba Agua Mineral 330 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/minalba_agua_mineral_330_ml.webp"
+  },
+  {
+    "file": "minalba_agua_mineral_5_l.webp",
+    "name": "Minalba Agua Mineral 5 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/minalba_agua_mineral_5_l.webp"
+  },
+  {
+    "file": "minalba_agua_mineral_600_ml.webp",
+    "name": "Minalba Agua Mineral 600 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/minalba_agua_mineral_600_ml.webp"
+  },
+  {
+    "file": "mistolin_limpiador_multiusos_lavanda_900_ml.webp",
+    "name": "Mistolin Limpiador Multiusos Lavanda 900 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/mistolin_limpiador_multiusos_lavanda_900_ml.webp"
+  },
+  {
+    "file": "mistolin_limpiador_multiusos_limon_900_ml.webp",
+    "name": "Mistolin Limpiador Multiusos Limon 900 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/mistolin_limpiador_multiusos_limon_900_ml.webp"
+  },
+  {
+    "file": "monster_bebida_energizante_473_ml.webp",
+    "name": "Monster Bebida Energizante 473 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/monster_bebida_energizante_473_ml.webp"
+  },
+  {
+    "file": "montalban_azucar_morena_1_kg.webp",
+    "name": "Montalban Azúcar Morena 1 KG",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/montalban_azucar_morena_1_kg.webp"
+  },
+  {
+    "file": "natuchips_platanitos_con_sal_150_g.webp",
+    "name": "Natuchips Platanitos Con Sal 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/natuchips_platanitos_con_sal_150_g.webp"
+  },
+  {
+    "file": "nelly_crema_para_batir_200_ml.webp",
+    "name": "Nelly Crema para Batir 200 ML",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nelly_crema_para_batir_200_ml.webp"
+  },
+  {
+    "file": "nelly_margarina_1_kg.webp",
+    "name": "Nelly Margarina 1 KG",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nelly_margarina_1_kg.webp"
+  },
+  {
+    "file": "nelly_margarina_250_g.webp",
+    "name": "Nelly Margarina 250 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nelly_margarina_250_g.webp"
+  },
+  {
+    "file": "nelly_margarina_500_g.webp",
+    "name": "Nelly Margarina 500 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nelly_margarina_500_g.webp"
+  },
+  {
+    "file": "nescafe_cafe_instantaneo_dolca_170_g.webp",
+    "name": "Nescafe Café Instantáneo Dolca 170 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/nescafe_cafe_instantaneo_dolca_170_g.webp"
+  },
+  {
+    "file": "nescafe_cafe_instantaneo_matinal_50_g.webp",
+    "name": "Nescafe Café Instantáneo Matinal 50 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/nescafe_cafe_instantaneo_matinal_50_g.webp"
+  },
+  {
+    "file": "nescafe_cafe_instantaneo_tradicion_100_g.webp",
+    "name": "Nescafe Café Instantáneo Tradicion 100 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/nescafe_cafe_instantaneo_tradicion_100_g.webp"
+  },
+  {
+    "file": "nescafe_cafe_instantaneo_tradicion_200_g.webp",
+    "name": "Nescafe Café Instantáneo Tradicion 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/nescafe_cafe_instantaneo_tradicion_200_g.webp"
+  },
+  {
+    "file": "nescafe_cafe_instantaneo_tradicion_50_g.webp",
+    "name": "Nescafe Café Instantáneo Tradicion 50 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/nescafe_cafe_instantaneo_tradicion_50_g.webp"
+  },
+  {
+    "file": "nesquik_cacao_en_polvo_400_g.webp",
+    "name": "Nesquik Cacao en Polvo 400 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/nesquik_cacao_en_polvo_400_g.webp"
+  },
+  {
+    "file": "nestea_te_helado_durazno_1_5_l.webp",
+    "name": "Nestea Té Helado Durazno 1 5 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/nestea_te_helado_durazno_1_5_l.webp"
+  },
+  {
+    "file": "nestle_crema_de_leche_300_g.webp",
+    "name": "Nestle Crema De Leche 300 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nestle_crema_de_leche_300_g.webp"
+  },
+  {
+    "file": "nestle_la_lechera_leche_condensada_397_g.webp",
+    "name": "Nestle La Lechera Leche Condensada 397 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nestle_la_lechera_leche_condensada_397_g.webp"
+  },
+  {
+    "file": "nevex_suavizante_de_ropa_1_l.webp",
+    "name": "Nevex Suavizante De Ropa 1 L",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/nevex_suavizante_de_ropa_1_l.webp"
+  },
+  {
+    "file": "nivea_crema_corporal_400_ml.webp",
+    "name": "Nivea Crema Corporal 400 ML",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nivea_crema_corporal_400_ml.webp"
+  },
+  {
+    "file": "nucita_crema_de_chocolate_y_avellana_35_g.webp",
+    "name": "Nucita Crema De Chocolate Y Avellana 35 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nucita_crema_de_chocolate_y_avellana_35_g.webp"
+  },
+  {
+    "file": "nugaton_chocolate_con_mani_27_g.webp",
+    "name": "Nugaton Chocolate Con Maní 27 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/nugaton_chocolate_con_mani_27_g.webp"
+  },
+  {
+    "file": "nutella_crema_de_avellanas_350_g.webp",
+    "name": "Nutella Crema De Avellanas 350 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nutella_crema_de_avellanas_350_g.webp"
+  },
+  {
+    "file": "nutribela_avena_en_hojuelas_400_g.webp",
+    "name": "Nutribela Avena en Hojuelas 400 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/nutribela_avena_en_hojuelas_400_g.webp"
+  },
+  {
+    "file": "oreo_galleta_rellena_chocolate_432_g.webp",
+    "name": "Oreo Galleta Rellena Chocolate 432 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/oreo_galleta_rellena_chocolate_432_g.webp"
+  },
+  {
+    "file": "oreo_galleta_rellena_de_chocolate_108_g.webp",
+    "name": "Oreo Galleta Rellena De Chocolate 108 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/oreo_galleta_rellena_de_chocolate_108_g.webp"
+  },
+  {
+    "file": "oreo_galleta_rellena_vainilla_108_g.webp",
+    "name": "Oreo Galleta Rellena Vainilla 108 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/oreo_galleta_rellena_vainilla_108_g.webp"
+  },
+  {
+    "file": "oscar_mayer_salchichas_500_g.webp",
+    "name": "Oscar Mayer Salchichas 500 G",
+    "category": "Charcutería",
+    "tax_type": "G",
+    "image_url": "/catalogo/oscar_mayer_salchichas_500_g.webp"
+  },
+  {
+    "file": "p_a_n_harina_de_arroz_1_kg.webp",
+    "name": "P A N Harina De Arroz 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/p_a_n_harina_de_arroz_1_kg.webp"
+  },
+  {
+    "file": "p_a_n_harina_de_maiz_amarilla_1_kg.webp",
+    "name": "P A N Harina De Maíz Amarilla 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/p_a_n_harina_de_maiz_amarilla_1_kg.webp"
+  },
+  {
+    "file": "p_a_n_harina_de_maiz_blanca_1_kg.webp",
+    "name": "P A N Harina De Maíz Blanca 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/p_a_n_harina_de_maiz_blanca_1_kg.webp"
+  },
+  {
+    "file": "p_a_n_harina_de_maiz_dulce_1_kg.webp",
+    "name": "P A N Harina De Maíz Dulce 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/p_a_n_harina_de_maiz_dulce_1_kg.webp"
+  },
+  {
+    "file": "p_a_n_harina_integral_de_maiz_1_kg.webp",
+    "name": "P A N Harina Integral De Maíz 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/p_a_n_harina_integral_de_maiz_1_kg.webp"
+  },
+  {
+    "file": "palmolive_jabon_de_bano_naturals_120_g.webp",
+    "name": "Palmolive Jabón De Bano Naturals 120 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/palmolive_jabon_de_bano_naturals_120_g.webp"
+  },
+  {
+    "file": "palmolive_jabon_de_bano_naturals_oliva_120_g.webp",
+    "name": "Palmolive Jabón De Bano Naturals Oliva 120 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/palmolive_jabon_de_bano_naturals_oliva_120_g.webp"
+  },
+  {
+    "file": "palmolive_lavaplatos_liquido_500_ml.webp",
+    "name": "Palmolive Lavaplatos Líquido 500 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/palmolive_lavaplatos_liquido_500_ml.webp"
+  },
+  {
+    "file": "palmolive_shampoo_nutri_therapy_400_ml.webp",
+    "name": "Palmolive Shampoo Nutri Therapy 400 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/palmolive_shampoo_nutri_therapy_400_ml.webp"
+  },
+  {
+    "file": "pampero_aceitunas_rellenas_250_g.webp",
+    "name": "Pampero Aceitunas Rellenas 250 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/pampero_aceitunas_rellenas_250_g.webp"
+  },
+  {
+    "file": "pampers_panales_talla_m_10_unidades.webp",
+    "name": "Pampers Pañales Talla M 10 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/pampers_panales_talla_m_10_unidades.webp"
+  },
+  {
+    "file": "pampers_toallitas_humedas_56_unidades.webp",
+    "name": "Pampers Toallitas Húmedas 56 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/pampers_toallitas_humedas_56_unidades.webp"
+  },
+  {
+    "file": "pan_harina_de_maiz_para_cachapas_500_g.webp",
+    "name": "Pan Harina De Maíz para Cachapas 500 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/pan_harina_de_maiz_para_cachapas_500_g.webp"
+  },
+  {
+    "file": "pantene_shampoo_restauracion_400_ml.webp",
+    "name": "Pantene Shampoo Restauracion 400 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/pantene_shampoo_restauracion_400_ml.webp"
+  },
+  {
+    "file": "parmalat_leche_uht_completa_1_l.webp",
+    "name": "Parmalat Leche Uht Completa 1 L",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/parmalat_leche_uht_completa_1_l.webp"
+  },
+  {
+    "file": "parmalat_leche_uht_descremada_1_l.webp",
+    "name": "Parmalat Leche Uht Descremada 1 L",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/parmalat_leche_uht_descremada_1_l.webp"
+  },
+  {
+    "file": "pepito_snack_de_maiz_con_queso_120_g.webp",
+    "name": "Pepito Snack De Maíz Con Queso 120 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/pepito_snack_de_maiz_con_queso_120_g.webp"
+  },
+  {
+    "file": "pepito_snack_de_maiz_con_queso_30_g.webp",
+    "name": "Pepito Snack De Maíz Con Queso 30 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/pepito_snack_de_maiz_con_queso_30_g.webp"
+  },
+  {
+    "file": "pepsi_refresco_cola_1_5_l.webp",
+    "name": "Pepsi Refresco Cola 1 5 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/pepsi_refresco_cola_1_5_l.webp"
+  },
+  {
+    "file": "pepsi_refresco_cola_2_l.webp",
+    "name": "Pepsi Refresco Cola 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/pepsi_refresco_cola_2_l.webp"
+  },
+  {
+    "file": "pepsi_refresco_cola_355_ml_lata.webp",
+    "name": "Pepsi Refresco Cola 355 ML Lata",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/pepsi_refresco_cola_355_ml_lata.webp"
+  },
+  {
+    "file": "pepsi_refresco_cola_400_ml_400_ml.webp",
+    "name": "Pepsi Refresco Cola 400 ML 400 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/pepsi_refresco_cola_400_ml_400_ml.webp"
+  },
+  {
+    "file": "pepsi_refresco_cola_lata_355_ml.webp",
+    "name": "Pepsi Refresco Cola Lata 355 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/pepsi_refresco_cola_lata_355_ml.webp"
+  },
+  {
+    "file": "pepsi_refresco_cola_light_2_l.webp",
+    "name": "Pepsi Refresco Cola Light 2 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/pepsi_refresco_cola_light_2_l.webp"
+  },
+  {
+    "file": "pepsodent_pasta_dental_75_ml.webp",
+    "name": "Pepsodent Pasta Dental 75 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/pepsodent_pasta_dental_75_ml.webp"
+  },
+  {
+    "file": "ping_pong_mani_con_chocolate_30_g.webp",
+    "name": "Ping Pong Maní Con Chocolate 30 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/ping_pong_mani_con_chocolate_30_g.webp"
+  },
+  {
+    "file": "pinol_limpiador_multiusos_1_l.webp",
+    "name": "Pinol Limpiador Multiusos 1 L",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/pinol_limpiador_multiusos_1_l.webp"
+  },
+  {
+    "file": "pirulin_barquillas_rellenas_de_chocolate_150_g.webp",
+    "name": "Pirulin Barquillas Rellenas De Chocolate 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/pirulin_barquillas_rellenas_de_chocolate_150_g.webp"
+  },
+  {
+    "file": "pirulin_barquillas_rellenas_de_chocolate_300_g.webp",
+    "name": "Pirulin Barquillas Rellenas De Chocolate 300 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/pirulin_barquillas_rellenas_de_chocolate_300_g.webp"
+  },
+  {
+    "file": "platanitos_margarita_platanitos_verdes_100_g.webp",
+    "name": "Platanitos Margarita Platanitos Verdes 100 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/platanitos_margarita_platanitos_verdes_100_g.webp"
+  },
+  {
+    "file": "platanitos_natuchips_platanitos_verdes_140_g.webp",
+    "name": "Platanitos Natuchips Platanitos Verdes 140 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/platanitos_natuchips_platanitos_verdes_140_g.webp"
+  },
+  {
+    "file": "plumrose_jamon_cocido_200_g.webp",
+    "name": "Plumrose Jamón Cocido 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/plumrose_jamon_cocido_200_g.webp"
+  },
+  {
+    "file": "plumrose_mortadela_500_g.webp",
+    "name": "Plumrose Mortadela 500 G",
+    "category": "Charcutería",
+    "tax_type": "G",
+    "image_url": "/catalogo/plumrose_mortadela_500_g.webp"
+  },
+  {
+    "file": "plumrose_salchichas_tipo_viena_500_g.webp",
+    "name": "Plumrose Salchichas Tipo Viena 500 G",
+    "category": "Charcutería",
+    "tax_type": "G",
+    "image_url": "/catalogo/plumrose_salchichas_tipo_viena_500_g.webp"
+  },
+  {
+    "file": "polar_agua_mineral_600_ml.webp",
+    "name": "Polar Agua Mineral 600 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/polar_agua_mineral_600_ml.webp"
+  },
+  {
+    "file": "primor_arroz_blanco_1_kg.webp",
+    "name": "Primor Arroz Blanco 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/primor_arroz_blanco_1_kg.webp"
+  },
+  {
+    "file": "primor_papel_higienico_4_rollos_4_unidades.webp",
+    "name": "Primor Papel Higiénico 4 Rollos 4 unidades",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/primor_papel_higienico_4_rollos_4_unidades.webp"
+  },
+  {
+    "file": "primor_pasta_corta_pluma_1_kg.webp",
+    "name": "Primor Pasta Corta Pluma 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/primor_pasta_corta_pluma_1_kg.webp"
+  },
+  {
+    "file": "primor_pasta_larga_espagueti_1_kg.webp",
+    "name": "Primor Pasta Larga Espagueti 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/primor_pasta_larga_espagueti_1_kg.webp"
+  },
+  {
+    "file": "pringles_papas_crema_y_cebolla_124_g.webp",
+    "name": "Pringles Papas Crema Y Cebolla 124 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/pringles_papas_crema_y_cebolla_124_g.webp"
+  },
+  {
+    "file": "pringles_papas_original_124_g.webp",
+    "name": "Pringles Papas Original 124 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/pringles_papas_original_124_g.webp"
+  },
+  {
+    "file": "protex_jabon_antibacterial_fresh_110_g.webp",
+    "name": "Protex Jabón Antibacterial Fresh 110 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/protex_jabon_antibacterial_fresh_110_g.webp"
+  },
+  {
+    "file": "protex_jabon_antibacterial_original_110_g.webp",
+    "name": "Protex Jabón Antibacterial Original 110 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/protex_jabon_antibacterial_original_110_g.webp"
+  },
+  {
+    "file": "pudin_royal_pudin_de_chocolate_75_g.webp",
+    "name": "Pudin Royal Pudín De Chocolate 75 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/pudin_royal_pudin_de_chocolate_75_g.webp"
+  },
+  {
+    "file": "pudin_royal_pudin_de_vainilla_75_g.webp",
+    "name": "Pudin Royal Pudín De Vainilla 75 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/pudin_royal_pudin_de_vainilla_75_g.webp"
+  },
+  {
+    "file": "pura_vida_leche_en_polvo_completa_900_g.webp",
+    "name": "Pura Vida Leche en Polvo Completa 900 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/pura_vida_leche_en_polvo_completa_900_g.webp"
+  },
+  {
+    "file": "quaker_avena_en_hojuelas_400_g.webp",
+    "name": "Quaker Avena en Hojuelas 400 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/quaker_avena_en_hojuelas_400_g.webp"
+  },
+  {
+    "file": "quaker_avena_en_hojuelas_800_g.webp",
+    "name": "Quaker Avena en Hojuelas 800 G",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/quaker_avena_en_hojuelas_800_g.webp"
+  },
+  {
+    "file": "quaker_avena_instantanea_arequipe_300_g.webp",
+    "name": "Quaker Avena Instantanea Arequipe 300 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/quaker_avena_instantanea_arequipe_300_g.webp"
+  },
+  {
+    "file": "queso_llanero_queso_blanco_duro_1_kg.webp",
+    "name": "Queso Llanero Queso Blanco Duro 1 KG",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/queso_llanero_queso_blanco_duro_1_kg.webp"
+  },
+  {
+    "file": "queso_paisa_queso_blanco_pasteurizado_500_g.webp",
+    "name": "Queso Paisa Queso Blanco Pasteurizado 500 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/queso_paisa_queso_blanco_pasteurizado_500_g.webp"
+  },
+  {
+    "file": "quipesa_queso_amarillo_gouda_lonchas_250_g.webp",
+    "name": "Quipesa Queso Amarillo Gouda Lonchas 250 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/quipesa_queso_amarillo_gouda_lonchas_250_g.webp"
+  },
+  {
+    "file": "red_bull_bebida_energizante_250_ml.webp",
+    "name": "Red Bull Bebida Energizante 250 ML",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/red_bull_bebida_energizante_250_ml.webp"
+  },
+  {
+    "file": "rexona_desodorante_roll_on_hombre_50_ml.webp",
+    "name": "Rexona Desodorante Roll On Hombre 50 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/rexona_desodorante_roll_on_hombre_50_ml.webp"
+  },
+  {
+    "file": "rexona_desodorante_roll_on_mujer_50_ml.webp",
+    "name": "Rexona Desodorante Roll On Mujer 50 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/rexona_desodorante_roll_on_mujer_50_ml.webp"
+  },
+  {
+    "file": "ricura_caramelos_surtidos_150_g.webp",
+    "name": "Ricura Caramelos Surtidos 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/ricura_caramelos_surtidos_150_g.webp"
+  },
+  {
+    "file": "rikesa_queso_fundido_en_lonchas_250_g.webp",
+    "name": "Rikesa Queso Fundido en Lonchas 250 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/rikesa_queso_fundido_en_lonchas_250_g.webp"
+  },
+  {
+    "file": "robin_hood_harina_de_trigo_1_kg.webp",
+    "name": "Robin Hood Harina De Trigo 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/robin_hood_harina_de_trigo_1_kg.webp"
+  },
+  {
+    "file": "ronco_pasta_linguine_1_kg.webp",
+    "name": "Ronco Pasta Linguine 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/ronco_pasta_linguine_1_kg.webp"
+  },
+  {
+    "file": "ronco_pasta_vermicelli_1_kg.webp",
+    "name": "Ronco Pasta Vermicelli 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/ronco_pasta_vermicelli_1_kg.webp"
+  },
+  {
+    "file": "rosal_papel_higienico_4_rollos_4_unidades.webp",
+    "name": "Rosal Papel Higiénico 4 Rollos 4 unidades",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/rosal_papel_higienico_4_rollos_4_unidades.webp"
+  },
+  {
+    "file": "rosal_servilletas_100_unidades.webp",
+    "name": "Rosal Servilletas 100 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/rosal_servilletas_100_unidades.webp"
+  },
+  {
+    "file": "ruffles_papas_fritas_original_125_g.webp",
+    "name": "Ruffles Papas Fritas Original 125 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/ruffles_papas_fritas_original_125_g.webp"
+  },
+  {
+    "file": "ruffles_papas_fritas_queso_125_g.webp",
+    "name": "Ruffles Papas Fritas Queso 125 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/ruffles_papas_fritas_queso_125_g.webp"
+  },
+  {
+    "file": "samba_galleta_rellena_de_chocolate_150_g.webp",
+    "name": "Samba Galleta Rellena De Chocolate 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/samba_galleta_rellena_de_chocolate_150_g.webp"
+  },
+  {
+    "file": "samba_galleta_rellena_de_fresa_150_g.webp",
+    "name": "Samba Galleta Rellena De Fresa 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/samba_galleta_rellena_de_fresa_150_g.webp"
+  },
+  {
+    "file": "samba_galleta_rellena_de_vainilla_150_g.webp",
+    "name": "Samba Galleta Rellena De Vainilla 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/samba_galleta_rellena_de_vainilla_150_g.webp"
+  },
+  {
+    "file": "savital_shampoo_sabila_550_ml.webp",
+    "name": "Savital Shampoo Sabila 550 ML",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/savital_shampoo_sabila_550_ml.webp"
+  },
+  {
+    "file": "savoy_caramelo_bolas_de_menta_150_g.webp",
+    "name": "Savoy Caramelo Bolas De Menta 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/savoy_caramelo_bolas_de_menta_150_g.webp"
+  },
+  {
+    "file": "savoy_chocolate_con_leche_carre_130_g.webp",
+    "name": "Savoy Chocolate Con Leche Carre 130 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/savoy_chocolate_con_leche_carre_130_g.webp"
+  },
+  {
+    "file": "savoy_chocolate_con_leche_carre_30_g.webp",
+    "name": "Savoy Chocolate Con Leche Carre 30 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/savoy_chocolate_con_leche_carre_30_g.webp"
+  },
+  {
+    "file": "savoy_chocolate_cri_cri_27_g.webp",
+    "name": "Savoy Chocolate Cri Cri 27 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/savoy_chocolate_cri_cri_27_g.webp"
+  },
+  {
+    "file": "savoy_chocolate_de_leche_30_g.webp",
+    "name": "Savoy Chocolate De Leche 30 G",
+    "category": "Lácteos",
+    "tax_type": "G",
+    "image_url": "/catalogo/savoy_chocolate_de_leche_30_g.webp"
+  },
+  {
+    "file": "savoy_chocolate_samba_32_g.webp",
+    "name": "Savoy Chocolate Samba 32 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/savoy_chocolate_samba_32_g.webp"
+  },
+  {
+    "file": "savoy_chocolate_samba_mani_32_g.webp",
+    "name": "Savoy Chocolate Samba Maní 32 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/savoy_chocolate_samba_mani_32_g.webp"
+  },
+  {
+    "file": "savoy_galak_chocolate_blanco_30_g.webp",
+    "name": "Savoy Galak Chocolate Blanco 30 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/savoy_galak_chocolate_blanco_30_g.webp"
+  },
+  {
+    "file": "scott_toallas_de_cocina_2_rollos.webp",
+    "name": "Scott Toallas De Cocina 2 Rollos",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/scott_toallas_de_cocina_2_rollos.webp"
+  },
+  {
+    "file": "sensodyne_pasta_dental_90_g.webp",
+    "name": "Sensodyne Pasta Dental 90 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/sensodyne_pasta_dental_90_g.webp"
+  },
+  {
+    "file": "suavitel_suavizante_de_ropa_1_l.webp",
+    "name": "Suavitel Suavizante De Ropa 1 L",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/suavitel_suavizante_de_ropa_1_l.webp"
+  },
+  {
+    "file": "supercoco_caramelo_de_coco_50_g.webp",
+    "name": "Supercoco Caramelo De Coco 50 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/supercoco_caramelo_de_coco_50_g.webp"
+  },
+  {
+    "file": "susy_galleta_maxi_de_coco_150_g.webp",
+    "name": "Susy Galleta Maxi De Coco 150 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/susy_galleta_maxi_de_coco_150_g.webp"
+  },
+  {
+    "file": "tide_detergente_liquido_1_l.webp",
+    "name": "Tide Detergente Líquido 1 L",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/tide_detergente_liquido_1_l.webp"
+  },
+  {
+    "file": "toddy_bebida_achocolatada_en_polvo_100_g.webp",
+    "name": "Toddy Bebida Achocolatada en Polvo 100 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/toddy_bebida_achocolatada_en_polvo_100_g.webp"
+  },
+  {
+    "file": "toddy_bebida_achocolatada_en_polvo_1_kg.webp",
+    "name": "Toddy Bebida Achocolatada en Polvo 1 KG",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/toddy_bebida_achocolatada_en_polvo_1_kg.webp"
+  },
+  {
+    "file": "toddy_bebida_achocolatada_en_polvo_200_g.webp",
+    "name": "Toddy Bebida Achocolatada en Polvo 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/toddy_bebida_achocolatada_en_polvo_200_g.webp"
+  },
+  {
+    "file": "toddy_bebida_achocolatada_en_polvo_400_g.webp",
+    "name": "Toddy Bebida Achocolatada en Polvo 400 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/toddy_bebida_achocolatada_en_polvo_400_g.webp"
+  },
+  {
+    "file": "toddy_chips_galletas_con_chispas_de_chocolate_130_g.webp",
+    "name": "Toddy Chips Galletas Con Chispas De Chocolate 130 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/toddy_chips_galletas_con_chispas_de_chocolate_130_g.webp"
+  },
+  {
+    "file": "torondoy_snack_de_maiz_30_g.webp",
+    "name": "Torondoy Snack De Maíz 30 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/torondoy_snack_de_maiz_30_g.webp"
+  },
+  {
+    "file": "toronto_chocolatina_30_g.webp",
+    "name": "Toronto Chocolatina 30 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/toronto_chocolatina_30_g.webp"
+  },
+  {
+    "file": "tosticos_snack_de_platano_100_g.webp",
+    "name": "Tosticos Snack De Platano 100 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/tosticos_snack_de_platano_100_g.webp"
+  },
+  {
+    "file": "trident_chicles_fresa_18_unidades.webp",
+    "name": "Trident Chicles Fresa 18 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/trident_chicles_fresa_18_unidades.webp"
+  },
+  {
+    "file": "trident_chicles_menta_18_unidades.webp",
+    "name": "Trident Chicles Menta 18 unidades",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/trident_chicles_menta_18_unidades.webp"
+  },
+  {
+    "file": "ucab_arroz_blanco_tipo_i_1_kg.webp",
+    "name": "Ucab Arroz Blanco Tipo I 1 KG",
+    "category": "Granos",
+    "tax_type": "G",
+    "image_url": "/catalogo/ucab_arroz_blanco_tipo_i_1_kg.webp"
+  },
+  {
+    "file": "underwood_deviled_ham_spread_113_g.webp",
+    "name": "Underwood Deviled Ham Spread 113 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/underwood_deviled_ham_spread_113_g.webp"
+  },
+  {
+    "file": "vatel_aceite_vegetal_1_l.webp",
+    "name": "Vatel Aceite Vegetal 1 L",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/vatel_aceite_vegetal_1_l.webp"
+  },
+  {
+    "file": "vatel_aceite_vegetal_mezcla_1_l.webp",
+    "name": "Vatel Aceite Vegetal Mezcla 1 L",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/vatel_aceite_vegetal_mezcla_1_l.webp"
+  },
+  {
+    "file": "vel_rosa_jabon_en_barra_200_g.webp",
+    "name": "Vel Rosa Jabón en Barra 200 G",
+    "category": "Abarrotes",
+    "tax_type": "G",
+    "image_url": "/catalogo/vel_rosa_jabon_en_barra_200_g.webp"
+  },
+  {
+    "file": "vim_limpiador_en_polvo_500_g.webp",
+    "name": "Vim Limpiador en Polvo 500 G",
+    "category": "Limpieza",
+    "tax_type": "G",
+    "image_url": "/catalogo/vim_limpiador_en_polvo_500_g.webp"
+  },
+  {
+    "file": "yukery_jugo_de_durazno_1_l.webp",
+    "name": "Yukery Jugo De Durazno 1 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/yukery_jugo_de_durazno_1_l.webp"
+  },
+  {
+    "file": "yukery_jugo_de_manzana_1_l.webp",
+    "name": "Yukery Jugo De Manzana 1 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/yukery_jugo_de_manzana_1_l.webp"
+  },
+  {
+    "file": "yukery_jugo_de_naranja_1_l.webp",
+    "name": "Yukery Jugo De Naranja 1 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/yukery_jugo_de_naranja_1_l.webp"
+  },
+  {
+    "file": "yukery_jugo_de_pera_1_l.webp",
+    "name": "Yukery Jugo De Pera 1 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/yukery_jugo_de_pera_1_l.webp"
+  },
+  {
+    "file": "yukery_nestea_limon_1_5_l.webp",
+    "name": "Yukery Nestea Limon 1 5 L",
+    "category": "Bebidas",
+    "tax_type": "G",
+    "image_url": "/catalogo/yukery_nestea_limon_1_5_l.webp"
+  }
+]
