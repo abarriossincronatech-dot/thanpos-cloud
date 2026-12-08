@@ -1,6 +1,6 @@
 ﻿/* ThanPos Cloud Â· service worker
    Cachea la interfaz y los estÃ¡ticos. Nunca intercepta Supabase ni las ventas. */
-const VERSION = 'thanpos-cloud-v2.0.1';
+const VERSION = 'thanpos-cloud-v2.0.2';
 const SHELL = [
   '/',
   '/index.html',
@@ -25,7 +25,15 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(keys.filter((key) => key !== VERSION).map((key) => caches.delete(key))))
-      .then(() => self.clients.claim()),
+      .then(() => self.clients.claim())
+      .then(() => self.clients.matchAll({ type: 'window', includeUncontrolled: true }))
+      .then((clients) => {
+        clients.forEach((client) => {
+          if ('navigate' in client) {
+            client.navigate(client.url).catch(() => {});
+          }
+        });
+      }),
   );
 });
 
