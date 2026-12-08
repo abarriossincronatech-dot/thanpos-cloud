@@ -129,6 +129,22 @@ export function POSPage() {
     });
   }
 
+  function handleSearchKeyDown(event: React.KeyboardEvent<HTMLInputElement>) {
+    if (event.key !== 'Enter') return;
+    const term = search.trim();
+    if (!term) return;
+    const normalized = normalizeText(term);
+    const exact = products.find((product) => {
+      if (product.stock <= 0) return false;
+      return [product.barcode, product.sku].some((value) => normalizeText(value ?? '') === normalized);
+    });
+    const match = exact ?? (filtered.length === 1 ? filtered[0] : null);
+    if (!match) return;
+    event.preventDefault();
+    addProduct(match);
+    setSearch('');
+  }
+
   function updateQty(key: string, delta: number) {
     setCart((current) =>
       current
@@ -165,8 +181,26 @@ export function POSPage() {
     setPayments((current) => current.map((row) => (row.key === key ? { ...row, ...patch } : row)));
   }
 
+  function remainingAmount(currency: 'USD' | 'VES', rows: PaymentRow[], excludeKey?: string) {
+    const paid = rows.reduce((sum, payment) => {
+      if (excludeKey && payment.key === excludeKey) return sum;
+      const amount = parseNumber(payment.amount);
+      if (amount <= 0) return sum;
+      return sum + (payment.currency === 'VES' && rate > 0 ? amount / rate : amount);
+    }, 0);
+    const remUsd = Math.max(0, totals.totalUsd - paid);
+    return currency === 'VES' ? (remUsd * rate).toFixed(2) : remUsd.toFixed(2);
+  }
+
   function setMethod(key: string, method: PaymentMethod) {
-    updatePayment(key, { method, currency: paymentCurrency(method), reference: '' });
+    setPayments((current) => {
+      const currency = paymentCurrency(method);
+      return current.map((row) => {
+        if (row.key !== key) return row;
+        const amount = parseNumber(row.amount) <= 0 ? remainingAmount(currency, current, key) : row.amount;
+        return { ...row, method, currency, reference: '', amount };
+      });
+    });
   }
 
   async function confirmSale() {
@@ -317,7 +351,7 @@ export function POSPage() {
             <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
               <div className="relative flex-1">
                 <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2" style={{ color: 'var(--muted)' }} />
-                <Input className="!pl-9" placeholder="Buscar producto, código o código de barras…" value={search} onChange={(event) => setSearch(event.target.value)} />
+                <Input className="!pl-9" placeholder="Buscar producto, código o código de barras (Enter para agregar)" value={search} onChange={(event) => setSearch(event.target.value)} onKeyDown={handleSearchKeyDown} autoFocus />
               </div>
               <div className="flex gap-1.5 overflow-x-auto no-scrollbar">
                 {categories.slice(0, 8).map((item) => (
@@ -529,7 +563,18 @@ export function POSPage() {
             </div>
           ))}
 
-          <Button variant="outline" size="sm" onClick={() => setPayments((current) => [...current, newPayment()])} icon={<Plus className="h-4 w-4" />}>
+          <Button
+            variant="outline"
+            size="sm"
+            onClick={() =>
+              setPayments((current) => {
+                const next = newPayment();
+                next.amount = remainingAmount(next.currency, current);
+                return [...current, next];
+              })
+            }
+            icon={<Plus className="h-4 w-4" />}
+          >
             Agregar otro método de pago
           </Button>
 

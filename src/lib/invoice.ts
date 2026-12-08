@@ -95,7 +95,7 @@ export function buildInvoiceHTML(
     <div class="r-row r-total"><span>TOTAL</span><span class="r-num">Bs ${formatBsPlain(sale.total_bs)}</span></div>
     ${settings.show_payments && paymentRows ? `<div class="r-rule"></div><div class="r-small" style="font-weight:700">PAGOS</div>${paymentRows}` : ''}
     ${settings.show_change ? `<div class="r-row"><span>CAMBIO</span><span class="r-num">Bs ${formatBsPlain(change)}</span></div>` : ''}
-    ${settings.show_rate ? `<div class="r-small">Tasa aplicada: Bs ${formatRate(sale.rate)} por USD · Total ref. $ ${Number(sale.total_usd).toFixed(2)}</div>` : ''}
+    ${settings.show_rate ? `<div class="r-small">Tasa aplicada: Bs ${formatRate(sale.rate)} por USD</div>` : ''}
     <div class="r-rule"></div>
     <div class="r-center r-small">${esc(settings.footer || 'Gracias por su compra.')}</div>
     <div class="r-center r-small">Comprobante de venta. No sustituye factura fiscal del SENIAT.</div>
@@ -233,7 +233,6 @@ export function invoiceWhatsAppText(sale: Sale, tenant: Tenant, settings: Invoic
     `Total: *Bs ${formatBsPlain(sale.total_bs)}*`,
     `IVA G${formatTaxRate(tenant.tax_rate ?? 16)}%: Bs ${formatBsPlain(sale.tax_bs)}`,
     `Exento: Bs ${formatBsPlain(sale.exempt_bs)}`,
-    `Tasa: Bs ${formatRate(sale.rate)} / USD`,
     '',
     'Gracias por su compra.',
   ]
