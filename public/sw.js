@@ -1,6 +1,6 @@
 ﻿/* ThanPos Cloud Â· service worker
    Cachea la interfaz y los estÃ¡ticos. Nunca intercepta Supabase ni las ventas. */
-const VERSION = 'thanpos-cloud-v2.0.3';
+const VERSION = 'thanpos-cloud-v2.0.4';
 const SHELL = [
   '/',
   '/index.html',

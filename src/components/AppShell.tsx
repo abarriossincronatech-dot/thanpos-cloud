@@ -32,6 +32,7 @@ import { applyBrandColor, useTheme } from '@/lib/theme';
 import { cn, elapsed, initials } from '@/lib/utils';
 import { formatRate } from '@/lib/money';
 import { Badge, Button } from '@/components/ui';
+import { usePwaUpdate } from '@/lib/pwa';
 
 interface NavItem {
   path: RoutePath;
@@ -160,6 +161,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   const { session, profile, tenant, isSuperadmin, signOut, blockedReason } = useAuth();
   const { theme, toggle } = useTheme();
   const { online, pending, syncing, sync } = useSyncStatus();
+  const { hasUpdate, applyUpdate } = usePwaUpdate();
   const [mobileNav, setMobileNav] = useState(false);
   const route = useRoute();
 
@@ -215,6 +217,18 @@ export function AppShell({ children }: { children: ReactNode }) {
             </div>
             <div className="ml-auto flex items-center gap-1.5 sm:gap-2">
               <RatePill />
+              {hasUpdate ? (
+                <button
+                  type="button"
+                  onClick={applyUpdate}
+                  className="flex items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-[11px] font-bold"
+                  style={{ borderColor: 'color-mix(in srgb, var(--primary) 40%, transparent)', background: 'var(--primary-soft)', color: 'var(--primary)' }}
+                  title="Hay una nueva versión disponible"
+                >
+                  <RefreshCw className="h-3.5 w-3.5" />
+                  Actualizar
+                </button>
+              ) : null}
               {pending > 0 ? (
                 <button
                   type="button"
