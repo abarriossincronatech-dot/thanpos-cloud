@@ -89,6 +89,17 @@ export function POSPage() {
     [cart, rate, globalDiscount, tenant?.tax_rate],
   );
 
+  useEffect(() => {
+    if (!payOpen) return;
+    setPayments((current) => {
+      if (current.length !== 1) return current;
+      const only = current[0];
+      const amount = only.currency === 'USD' ? totals.totalUsd.toFixed(2) : totals.totalBs.toFixed(2);
+      if (only.amount === amount) return current;
+      return [{ ...only, amount }];
+    });
+  }, [payOpen, totals.totalBs, totals.totalUsd]);
+
   const paidUsd = useMemo(
     () =>
       payments.reduce((sum, payment) => {
